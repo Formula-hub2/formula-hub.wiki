@@ -5,11 +5,11 @@
 
 Miembro (Apellidos, Nombre) | Implicación [1-10]
 --- | ---
-de Castro Mañas, Francisco | [1-10]
-García Pérez, Jesús | [1-10]
-Mateos Marín, Ángel | [1-10]
-Murillo Gómez, Carolina | [1-10]
-Recio Gil, Marta | [1-10]
+de Castro Mañas, Francisco | 10
+García Pérez, Jesús | 10
+Mateos Marín, Ángel | 10
+Murillo Gómez, Carolina | 10
+Recio Gil, Marta | 10
 Suárez Coronel, Celia | 10
 
 <h2 data-path-to-node="6"> Enlaces de interes: </h2>
@@ -57,7 +57,7 @@ Mateos Marín, Ángel | HH | 9 | $\color{green}{+959}$ $\color{red}{-599}$ <b>= 
 Murillo Gómez, Carolina | HH | 14 | $\color{green}{+1434}$ $\color{red}{-212}$ <b>= 1222</b> | 9 | 4 | Active session management | H
 Recio Gil, Marta | HH | 11 | $\color{green}{+906}$ $\color{red}{-106}$ <b>= 800</b> | 0 | 6 | Build my own dataset | M
 Suárez Coronel, Celia | HH | 18 | $\color{green}{+2458}$ $\color{red}{-1112}$ <b>= 1346</b> | 4 | 5 | Download own dataset | M
-TOTAL | tHH | 86 | $\color{green}{+9258}$ $\color{red}{-3641}$ <b>= 5617</b>| 90 | 18 | - | H(2) / M(2) / L(2)
+TOTAL | tHH | 86 | $\color{green}{+9258}$ $\color{red}{-3641}$ <b>= 5617</b>| 33 | 18 | - | H(2) / M(2) / L(2)
 
 
 </ol><hr data-path-to-node="10">
