@@ -264,4 +264,29 @@ Adaptamos el código de la funcionalidad y del test que lo prueba para realizar 
 - Modificar la Lógica (app/modules/auth/repositories.py): Editamos la condición de bloqueo en el repositorio de usuarios.
 - Actualizar el Test (app/modules/auth/tests/test_unit.py): Localizamos el test test_login_brute_force_limit. Actualmente itera 5 veces esperando un bloqueo. Lo cambiamos a 10.
 
+<b>Paso 4: Verificación Local</b>
+Es imperativo ejecutar los tests antes de integrar para asegurar que no introducimos errores en trunk.
+
+<b>Paso 5: Confirmación de Cambios (Commit)</b>
+Realizamos el commit asegurándonos de cumplir con Conventional Commits, ya que el CI lo validará.
+
+<b>Paso 6: Integración en Trunk (Merge Local)</b>
+Se cambia a la rama trunk y se ejecuta un merge origin "nombre_rama"
+
+<b>Paso 7: Validación y Subida (Push)</b>
+Subimos los cambios integrados al repositorio compartido.
+Al hacer esto, GitHub Actions se activa automáticamente en la rama trunk. Se ejecutan en paralelo:
+- CI_commits.yml: Verifica que el mensaje "feat: ..." es correcto.
+- CI_lint.yml: Verifica que no hay errores de estilo.
+- CI_pytest.yml: Ejecuta todos los tests del sistema.
+Si todo sale en verde (✅), el cambio se considera desplegado en desarrollo.
+
+<b>Paso 8: Despliegue a Producción</b>
+Cuando decidimos que esta versión debe llegar a los usuarios finales, sincronizamos trunk con main.
+Este push activa el pipeline de Despliegue Continuo:
+- DockerHub: Construye y sube la nueva imagen.
+- Webhook: Si los tests en main pasan, avisa a Render.
+- Discord: Recibimos la notificación: "🚀 Despliegue Iniciado! Render ha recibido la orden de actualizar la versión en main.".
+
+
 </div><div _ngcontent-ng-c3323941553="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"></div></div></table-block></response-element></div></div>
