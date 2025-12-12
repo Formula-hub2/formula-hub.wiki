@@ -288,5 +288,21 @@ Este push activa el pipeline de Despliegue Continuo:
 - Webhook: Si los tests en main pasan, avisa a Render.
 - Discord: Recibimos la notificación: "🚀 Despliegue Iniciado! Render ha recibido la orden de actualizar la versión en main.".
 
+<br>
+<h3 data-path-to-node="11">Conclusiones y trabajo futuro</h3>
+El desarrollo de FormulaHub ha demostrado que la adopción de prácticas modernas de ingeniería del software, como Trunk-Based Development y la Integración Continua (CI), es viable y beneficiosa incluso en equipos pequeños con dedicación parcial.
+
+<br>
+Las principales conclusiones extraídas tras la finalización de esta etapa son:
+
+- <b>Eficiencia del Flujo Ágil:</b> La decisión de eliminar las Pull Requests en favor de una integración directa en trunk ha agilizado el desarrollo, evitando cuellos de botella. Esto ha sido posible únicamente gracias a la disciplina del equipo y a la red de seguridad proporcionada por los tests automatizados (Pytest) y la validación de estilo.
+- <b>Robustez de la Infraestructura Híbrida:</b> La implementación de un entorno dual (ofreciendo Docker para rapidez y Vagrant con Ansible para una simulación fiel de un servidor) supone alternativas muy efectivas para mitigar los posibles problemas de compatibilidad.
+- <b>Automatización como Garantía de Calidad:</b> Delegar en GitHub Actions tareas repetitivas como el linting, la ejecución de pruebas y el despliegue y crear archivos de CI para verificar los commits de forma automática ha permitido al equipo centrar el tiempo disponible en la programación de funcionalidades y la lógica de negocio, reduciendo errores humanos en las entregas.
+
+A continuación se señalan algunas funcionalidades que aportan valor directo a la gestión de los datasets y a la experiencia de la comunidad que podrían ser añadidas en un futuro.
+
+- <b>Sistema de Valoración y Comentarios:</b> Permitir que los usuarios registrados puedan puntuar (sistema de estrellas) y comentar los datasets subidos por otros usuarios. Esto ayudará a identificar qué datasets son los más útiles o completos.
+- <b>Perfiles de Usuario Públicos:</b> Crear una vista de perfil donde se pueda consultar el historial de contribuciones de un usuario (cuántos datasets ha subido, su valoración media), fomentando la participación activa en la plataforma.
+- <b>Panel de Administración Básico:</b> Desarrollar una interfaz sencilla, accesible solo para usuarios con rol de administrador, para moderar el contenido (borrar datasets duplicados o inapropiados) y gestionar usuarios.
 
 </div><div _ngcontent-ng-c3323941553="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"></div></div></table-block></response-element></div></div>
