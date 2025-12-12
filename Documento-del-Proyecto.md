@@ -1,4 +1,4 @@
-# Documento del Proyecto: Formula-hub2
+# Formula-hub2
 
 ## Información del Equipo
 
