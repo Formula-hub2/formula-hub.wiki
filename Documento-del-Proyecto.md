@@ -36,17 +36,17 @@
 
 **Commits (trunk):**
 <p align="center">
-  <img width="632" height="123" alt="image" src="https://github.com/user-attachments/assets/31fc06fd-1be9-486a-9ffe-c3db17002bd7" />
+  <img width="640" height="121" alt="image" src="https://github.com/user-attachments/assets/cd8b0d62-d28b-4b56-9c42-6a6e837a9427" />
 </p>
 
 **Líneas de código (trunk):**
 <p align="center">
-<img width="1092" height="191" alt="image" src="https://github.com/user-attachments/assets/5cc9d4a7-2926-46da-b520-91238c7a9f24" />
+<img width="719" height="103" alt="image" src="https://github.com/user-attachments/assets/787a4ea5-677d-4a93-b80a-8e1f51ba7342" />
 </p>
 
 **Tests (trunk):**
 <p align="center">
-<img width="455" height="138" alt="image" src="https://github.com/user-attachments/assets/dbdf2002-e79f-4b8f-b10a-32394a0386f7" />
+<img width="264" height="103" alt="image" src="https://github.com/user-attachments/assets/c84811f9-00e7-4865-bc3a-2cde53ab5cb9" />
 </p>
 
 * [Issues](https://github.com/orgs/Formula-hub2/projects/1/views/1)
@@ -55,13 +55,13 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item (Descripción breve) | Dificultad (H/M/L) |
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- | :---: |
-| de Castro Mañas, Francisco | HH | 19 | $\color{green}{+2021}$ $\color{red}{-1362}$ **= 659** | 23 | 3 | Add download counter for datasets | L |
-| García Pérez, Jesús | HH | 15 | $\color{green}{+1480}$ $\color{red}{-250}$ **= 1230** | 15 | 5 | Two-factor authentication (2FA) | H |
-| Mateos Marín, Ángel | HH | 9 | $\color{green}{+959}$ $\color{red}{-599}$ **= 360** | 5 | 4 | Rate limiting on login | L |
-| Murillo Gómez, Carolina | HH | 14 | $\color{green}{+1434}$ $\color{red}{-212}$ **= 1222** | 9 | 4 | Active session management | H |
-| Recio Gil, Marta | HH | 11 | $\color{green}{+906}$ $\color{red}{-106}$ **= 800** | 0 | 6 | Build my own dataset | M |
-| Suárez Coronel, Celia | HH | 18 | $\color{green}{+2458}$ $\color{red}{-1112}$ **= 1346** | 4 | 5 | Download own dataset | M |
-| **TOTAL** | **tHH** | **86** | $\color{green}{+9258}$ $\color{red}{-3641}$ **= 5617**| **33** | **18** | - | **H(2) / M(2) / L(2)** |
+| de Castro Mañas, Francisco | 70 | 29 | $\color{green}{+3822}$ $\color{red}{-2342}$ **= 1480** | 32 | 4 | Add download counter for datasets | L |
+| García Pérez, Jesús | 70 | 16 | $\color{green}{+1670}$ $\color{red}{-356}$ **= 1314** | 15 | 6 | Two-factor authentication (2FA) | H |
+| Mateos Marín, Ángel | 70 | 19 | $\color{green}{+2536}$ $\color{red}{-1404}$ **= 1132** | 9 | 5 | Rate limiting on login | L |
+| Murillo Gómez, Carolina | 70 | 15 | $\color{green}{+1434}$ $\color{red}{-212}$ **= 1222** | 9 | 5 | Active session management | H |
+| Recio Gil, Marta | 70 | 15 | $\color{green}{+2022}$ $\color{red}{-764}$ **= 1258** | 17 | 7 | Build my own dataset | M |
+| Suárez Coronel, Celia | 70 | 18 | $\color{green}{+2458}$ $\color{red}{-1112}$ **= 1346** | 4 | 6 | Download own dataset | M |
+| **TOTAL** | **420** | **86** | $\color{green}{+13942}$ $\color{red}{-6190}$ **= 7752**| **86** | **19** | - | **H(2) / M(2) / L(2)** |
 
 ---
 
