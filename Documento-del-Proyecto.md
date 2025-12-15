@@ -34,14 +34,14 @@
 * [Historial de commits](https://github.com/Formula-hub2/formula-hub/commits/trunk/)
 * [Top commiters](https://github.com/Formula-hub2/formula-hub/pulse)
 
-**Commits (trunk):**
+**Commits:**
 <p align="center">
-  <img width="640" height="121" alt="image" src="https://github.com/user-attachments/assets/cd8b0d62-d28b-4b56-9c42-6a6e837a9427" />
+<img width="246" height="101" alt="image" src="https://github.com/user-attachments/assets/d8bc1a17-96ea-4d5b-a207-4e63e56c1a58" />
 </p>
 
-**Líneas de código (trunk):**
+**Líneas de código:**
 <p align="center">
-<img width="719" height="103" alt="image" src="https://github.com/user-attachments/assets/787a4ea5-677d-4a93-b80a-8e1f51ba7342" />
+<img width="698" height="101" alt="image" src="https://github.com/user-attachments/assets/35927000-396b-4c19-aed9-0cbd7f84f4c5" />
 </p>
 
 **Tests (trunk):**
@@ -55,13 +55,13 @@
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item (Descripción breve) | Dificultad (H/M/L) |
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- | :---: |
-| de Castro Mañas, Francisco | 70 | 29 | $\color{green}{+3822}$ $\color{red}{-2342}$ **= 1480** | 32 | 4 | Add download counter for datasets | L |
+| de Castro Mañas, Francisco | 70 | 30 | $\color{green}{+3829}$ $\color{red}{-2357}$ **= 1472** | 32 | 5 | Add download counter for datasets | L |
 | García Pérez, Jesús | 70 | 16 | $\color{green}{+1670}$ $\color{red}{-356}$ **= 1314** | 15 | 6 | Two-factor authentication (2FA) | H |
 | Mateos Marín, Ángel | 70 | 19 | $\color{green}{+2536}$ $\color{red}{-1404}$ **= 1132** | 9 | 5 | Rate limiting on login | L |
 | Murillo Gómez, Carolina | 70 | 15 | $\color{green}{+1434}$ $\color{red}{-212}$ **= 1222** | 9 | 5 | Active session management | H |
 | Recio Gil, Marta | 70 | 15 | $\color{green}{+2022}$ $\color{red}{-764}$ **= 1258** | 17 | 7 | Build my own dataset | M |
-| Suárez Coronel, Celia | 70 | 18 | $\color{green}{+2458}$ $\color{red}{-1112}$ **= 1346** | 4 | 6 | Download own dataset | M |
-| **TOTAL** | **420** | **86** | $\color{green}{+13942}$ $\color{red}{-6190}$ **= 7752**| **86** | **19** | - | **H(2) / M(2) / L(2)** |
+| Suárez Coronel, Celia | 70 | 23 | $\color{green}{+2474}$ $\color{red}{-1117}$ **= 1357** | 4 | 7 | Download own dataset | M |
+| **TOTAL** | **420** | **118** | $\color{green}{+13965}$ $\color{red}{-6210}$ **= 7755**| **86** | **21** | - | **H(2) / M(2) / L(2)** |
 
 ---
 
