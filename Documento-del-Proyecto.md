@@ -235,8 +235,8 @@ A continuación, se presenta un ejercicio práctico que ilustra el ciclo complet
 
 **Paso 1: Gestión de la Configuración (Creación de Issue)**
 Antes de tocar el código, formalizamos el requerimiento en GitHub Issues.
-* Título: `feat: Increase login attempt limit to 10`
-* Descripción: "Por petición de los usuarios, se debe relajar la política de seguridad de bloqueo de cuentas, aumentando el umbral de 5 a 10 intentos fallidos."
+* Título: `feat: Increase login attempt limit to 6`
+* Descripción: "Por petición de los usuarios, se debe relajar la política de seguridad de bloqueo de cuentas, aumentando el umbral de 5 a 6 intentos fallidos."
 * Estado: Se mueve la tarjeta a la columna "Ready" en el tablero Kanban.
 
 **Paso 2: Preparación del Entorno Local**
@@ -245,7 +245,7 @@ En nuestro terminal, aseguramos que partimos de la última versión estable de l
 **Paso 3: Modificación del Código y Tests**
 Adaptamos el código de la funcionalidad y del test que lo prueba para realizar el cambio sugerido.
 * Modificar la Lógica (`app/modules/auth/repositories.py`): Editamos la condición de bloqueo en el repositorio de usuarios.
-* Actualizar el Test (`app/modules/auth/tests/test_unit.py`): Localizamos el test `test_login_brute_force_limit`. Actualmente itera 5 veces esperando un bloqueo. Lo cambiamos a 10.
+* Actualizar el Test (`app/modules/auth/tests/test_unit.py`): Localizamos el test `test_login_brute_force_limit`. Actualmente itera 5 veces esperando un bloqueo. Lo cambiamos a 6.
 
 **Paso 4: Verificación Local**
 Es imperativo ejecutar los tests antes de integrar para asegurar que no introducimos errores en trunk.
